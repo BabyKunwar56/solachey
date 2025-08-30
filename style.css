@@ -1,0 +1,156 @@
+*{
+    margin:0px;
+    padding:0px;
+    text-decoration: none;
+    box-sizing: border-box;
+    list-style: none;
+    font-family: sans-serif;
+
+}
+
+header{
+width:100%;
+margin:auto;
+
+}
+.logos{
+    position: fixed;
+    left:10px;
+    top:50%;
+    gap:10px;
+    display: flex;
+    flex-direction: column;
+    font-size: 40px;
+    color:green;
+
+    
+}
+
+
+.headermid{
+    width:1470px;
+    display: flex;
+    margin-top: 30px;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    background-color: white;
+    box-shadow: 0px 0px 10px 2px #ccc;
+    padding: 0px 20px;
+    
+}
+
+.headerrow2>ul{
+
+    gap:40px;
+    display: flex;
+    font-size: 20px;
+
+   
+    
+
+}
+.headerrow2>ul>li>a{
+    color: rgba(15, 7, 163, 0.801);
+    text-transform: uppercase;
+    font-weight: 700;
+    
+
+}
+.headerrow2>ul>li{
+    padding-bottom: 10px;
+    position:relative;
+
+
+    
+
+}
+.dropdown{
+    position: absolute;
+    height:300px;
+    width:200px;
+    padding: 20px;
+    display: none;
+    background-color: #0cb8c4f7;
+    color:white;
+     top:100%; 
+     line-height: 30px;
+     box-shadow: 0px 0px 10px 2px #5dabbe;
+  
+}
+   .headerrow2>ul>li:hover .dropdown{
+    display: block;
+   }
+
+
+
+.section{
+    width:100%;
+    margin: auto;
+}
+.discoverdiv{
+    width:100%;
+    margin: auto;
+    background-color: #F2F2F6;
+}
+.discover{
+    
+    justify-content: center;
+    text-align: center;
+    padding: 60px;
+    font-size: 30px;
+    color:#223D6D;
+    font-weight: 700;
+   
+    
+}
+
+
+.solachey{
+    width:1320px;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+.discoverimages{
+    flex-basis: 33.33%;
+    object-fit: cover;
+    position: relative;
+     overflow: hidden;
+    
+
+
+}
+.discoverimages img{
+    width:100%;
+  display: block;
+  transition: 0.5s;
+ 
+    
+
+
+}
+ .discoverimages h3{
+    position:absolute;
+    top:0%;
+     height:100%;
+    width:100%;
+    display: flex;
+   justify-content: center;
+    align-items: center;
+    color: white;
+    background:#00000047;
+    transition: 0.5s;
+
+
+}
+.discoverimages:hover h3{
+    background-color:#00000097;
+}
+.discoverimages:hover img{
+    scale:1.2
+
+}
+
+
